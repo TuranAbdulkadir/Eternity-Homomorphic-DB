@@ -1,0 +1,7 @@
+build/
+eternity
+eternity.exe
+*.o
+.vscode/
+.idea/
+.DS_Store
